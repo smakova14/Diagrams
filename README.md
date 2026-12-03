@@ -1,4 +1,4 @@
-# BSA5_Diagrams
+# Diagrams
 
 Проект по построению диаграмм: DFD, Swimlane, State Diagram и State Table для барбершопа (BRB) и службы доставки (DLV).
 
